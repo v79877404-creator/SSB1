@@ -1,0 +1,64 @@
+body {
+    background-image: url("2.png"); /* Фоновое изображение или градиент */
+    background-repeat: no-repeat;
+    background-size: cover;
+    margin: 0;
+    padding: 0;
+}
+
+header {
+    display: flex;
+    align-items: center;
+    justify-content: space-around; /* Равномерное распределение элементов */
+    padding: 20px;
+}
+
+ul {
+    list-style: none;
+    display: flex;
+    margin: 0;
+    padding: 0;
+}
+
+li {
+    margin-left: 50px;
+}
+
+li a {
+    text-decoration: none;
+    color: white;
+    font-family: Helvetica, sans-serif;
+    font-size: 18px;
+}
+
+input {
+    width: 250px;
+    height: 30px;
+    padding-left: 15px;
+    border-radius: 42px;
+    border: 1px solid #ffffff;
+    outline: none;
+    position: relative;
+    transition: .3s linear;
+    background-color: #641180;
+    color: white;
+}
+
+::placeholder {
+    color: white;
+    font-family: Helvetica, sans-serif;
+}
+
+.sociao {
+    display: flex;
+    align-items: center;
+}
+
+.sociao img {
+    height: 30px;
+    margin-left: 10px;
+}
+
+.l {
+    height: 70px;
+}
